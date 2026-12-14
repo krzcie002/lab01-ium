@@ -9,6 +9,9 @@ __pycache__/
 # Konfiguracja lokalna
 .env
 
+# Dane lokalne
+data/
+
 # Pliki systemowe
 .DS_Store
 Thumbs.db
